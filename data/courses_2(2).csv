@@ -1,0 +1,31 @@
+Institution,Launch Date,Course Title,Course Subject,Honor Code Certificates,Participants (Course Content Accessed),% Posted in Forum,% Male,% Female
+MITx,01/15/2012,Synthetic Course 1,Computer Science,0,1000,3.0,35,65
+HarvardX,02/15/2012,Synthetic Course 2,Humanities,1,1250,4.3,42,58
+MITx,03/15/2012,Synthetic Course 3,"Science, Technology, Engineering, and Mathematics",0,1500,5.6,49,51
+HarvardX,04/15/2012,Synthetic Course 4,Computer Science,1,1750,6.9,56,44
+MITx,05/15/2012,Synthetic Course 5,Humanities,0,2000,8.2,63,37
+HarvardX,06/15/2012,Synthetic Course 6,"Science, Technology, Engineering, and Mathematics",1,2250,9.5,70,30
+MITx,01/15/2013,Synthetic Course 1,Computer Science,0,1180,3.2,36,64
+HarvardX,02/15/2013,Synthetic Course 2,Humanities,1,1430,4.5,43,57
+MITx,03/15/2013,Synthetic Course 3,"Science, Technology, Engineering, and Mathematics",0,1680,5.8,50,50
+HarvardX,04/15/2013,Synthetic Course 4,Computer Science,1,1930,7.1,57,43
+MITx,05/15/2013,Synthetic Course 5,Humanities,0,2180,8.4,64,36
+HarvardX,06/15/2013,Synthetic Course 6,"Science, Technology, Engineering, and Mathematics",1,2430,9.7,71,29
+MITx,01/15/2014,Synthetic Course 1,Computer Science,0,1360,3.4,37,63
+HarvardX,02/15/2014,Synthetic Course 2,Humanities,1,1610,4.7,44,56
+MITx,03/15/2014,Synthetic Course 3,"Science, Technology, Engineering, and Mathematics",0,1860,6.0,51,49
+HarvardX,04/15/2014,Synthetic Course 4,Computer Science,1,2110,7.3,58,42
+MITx,05/15/2014,Synthetic Course 5,Humanities,0,2360,8.6,65,35
+HarvardX,06/15/2014,Synthetic Course 6,"Science, Technology, Engineering, and Mathematics",1,2610,9.9,72,28
+MITx,01/15/2015,Synthetic Course 1,Computer Science,0,1540,3.6,38,62
+HarvardX,02/15/2015,Synthetic Course 2,Humanities,1,1790,4.9,45,55
+MITx,03/15/2015,Synthetic Course 3,"Science, Technology, Engineering, and Mathematics",0,2040,6.2,52,48
+HarvardX,04/15/2015,Synthetic Course 4,Computer Science,1,2290,7.5,59,41
+MITx,05/15/2015,Synthetic Course 5,Humanities,0,2540,8.8,66,34
+HarvardX,06/15/2015,Synthetic Course 6,"Science, Technology, Engineering, and Mathematics",1,2790,10.1,73,27
+MITx,01/15/2016,Synthetic Course 1,Computer Science,0,1720,3.8,39,61
+HarvardX,02/15/2016,Synthetic Course 2,Humanities,1,1970,5.1,46,54
+MITx,03/15/2016,Synthetic Course 3,"Science, Technology, Engineering, and Mathematics",0,2220,6.4,53,47
+HarvardX,04/15/2016,Synthetic Course 4,Computer Science,1,2470,7.7,60,40
+MITx,05/15/2016,Synthetic Course 5,Humanities,0,2720,9.0,67,33
+HarvardX,06/15/2016,Synthetic Course 6,"Science, Technology, Engineering, and Mathematics",1,2970,10.3,74,26
